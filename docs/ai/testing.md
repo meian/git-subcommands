@@ -6,8 +6,8 @@
 bash test/run.sh
 ```
 
-[test/run.sh](../../test/run.sh) は `test/test_*.sh` を実行する。
-[test/test_helpers.sh](../../test/test_helpers.sh) はテストから読み込む共通関数で、一時 Git リポジトリの作成やコマンドの標準出力・標準エラー・終了コードの収集を担う。
+[test/run.sh](../../test/run.sh) は `test/test_*.sh` のうち、[test/test_helpers.sh](../../test/test_helpers.sh) を除くファイルを実行する。
+各テストは `test_helpers.sh` を読み込み、共通関数で一時 Git リポジトリの作成やコマンドの標準出力・標準エラー・終了コードの収集を行う。
 変更箇所だけを確認する場合は、対応するファイルを `bash test/test_git_latest.sh` のように直接実行できる。
 
 | 対象 | 既存テストの確認範囲 |
